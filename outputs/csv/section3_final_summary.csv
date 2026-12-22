@@ -1,0 +1,11 @@
+Metric,Value
+H1 zero radius,0.9822108408040247
+H2 zero radius,1.0181113447917287
+H1 inverse causal and stable,True
+H2 inverse causal and stable,False
+Maximum magnitude-response difference,3.3861802251067274e-15
+Maximum all-pass magnitude error,9.325873406851315e-15
+NSE: H1 then inverse H1,8.588005558151399e-33
+NSE: H2 then inverse H1,1.7943296336199066
+Decoded after H1 inverse,Armin
+Decoded after H2 then H1 inverse,Armin

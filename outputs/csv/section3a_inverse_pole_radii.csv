@@ -1,0 +1,3 @@
+system,inverse_pole_radius,causal_stable_inverse,stable_ROC,causal_ROC
+H1 inverse,0.9822108408040247,True,|z| > 0.982211,|z| > 0.982211
+H2 inverse,1.0181113447917287,False,|z| < 1.018111 (anti-causal),|z| > 1.018111 (unstable)
