@@ -109,3 +109,58 @@ def test_symbol_energy():
     assert energies[0, 0] > energies[0, 1]
     assert energies[1, 1] > energies[1, 0]
 
+
+def test_closely_spaced_tone_detection():
+
+    # Original symbol duration: 20 ms
+    config = ModemConfig(
+        f0=1000.0,
+        f1=1025.0,
+        symbol_duration=0.020
+    )
+
+    bits = np.array([
+        0, 1, 1, 0, 1, 0, 0, 1,
+        1, 0, 1, 1, 0, 0, 1, 0
+    ])
+
+    from acoustic_modem.transmitter import modulate_bits
+
+    waveform = modulate_bits(bits, config)
+
+    detected_bits, energies = detect_bits(
+        waveform,
+        config
+    )
+
+    np.testing.assert_array_equal(
+        detected_bits,
+        bits
+    )
+
+    assert energies.shape == (len(bits), 2)
+
+
+def test_closely_spaced_tones_40ms():
+
+    config = ModemConfig(
+        f0=1000.0,
+        f1=1025.0,
+        symbol_duration=0.040
+    )
+
+    bits = np.array([0, 1, 1, 0, 1, 0])
+
+    from acoustic_modem.transmitter import modulate_bits
+
+    waveform = modulate_bits(bits, config)
+
+    detected_bits, energies = detect_bits(
+        waveform,
+        config
+    )
+
+    np.testing.assert_array_equal(
+        detected_bits,
+        bits
+    )
