@@ -1,0 +1,4 @@
+Tb_ms,N,frame_bits,frame_samples,frame_duration_s,raw_bit_rate_bps,DFT_bin_spacing_Hz,D_over_N,payload_bit_errors,payload_bits
+5.0,80,72,5760,0.36,200.0,200.0,0.3,6,40
+10.0,160,72,11520,0.72,100.0,100.0,0.15,1,40
+20.0,320,72,23040,1.44,50.0,50.0,0.075,0,40
