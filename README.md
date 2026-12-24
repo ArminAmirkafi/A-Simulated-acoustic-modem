@@ -145,6 +145,7 @@ They include filtering, synchronization, carrier analysis, inverse-system experi
 ## Limitations
 
 This is a simulated, educational implementation rather than a production modem. It currently assumes an ASCII-only payload and does not implement automatic timing acquisition, robust forward error correction, automatic gain control, or full channel equalization.
+fret not!! I will try to complete it over time!
 
 ## License
 
